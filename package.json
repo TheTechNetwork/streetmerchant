@@ -83,5 +83,14 @@
   },
   "volta": {
     "node": "16.18.0"
+  },
+  "overrides": {
+    "buffer": "npm:@unabandoned/buffer@^6.0.9",
+    "color": "npm:@unabandoned/color@^5.2.0",
+    "color-convert": "npm:@unabandoned/color-convert@^3.3.0",
+    "color-string": "npm:@unabandoned/color-string@^2.3.0",
+    "events": "npm:@unabandoned/events@^3.3.8",
+    "readable-stream": "npm:@unabandoned/readable-stream@^4.9.0",
+    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4"
   }
 }
